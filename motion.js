@@ -7,12 +7,13 @@
   let revealObserver;
 
   function resetDesk() {
+    if (!desk) return;
     desk.style.removeProperty("--desk-x");
     desk.style.removeProperty("--desk-y");
   }
 
   function moveDesk(event) {
-    if (paused || reducedMotion.matches || !finePointer.matches ||
+    if (!desk || paused || reducedMotion.matches || !finePointer.matches ||
         event.pointerType !== "mouse") return;
 
     const bounds = desk.getBoundingClientRect();
@@ -38,13 +39,15 @@
   function updateMotion() {
     document.documentElement.dataset.motion =
       paused || reducedMotion.matches ? "paused" : "running";
-    toggle.textContent = reducedMotion.matches
-      ? "Reduced motion"
-      : paused ? "Resume motion" : "Pause motion";
-    toggle.disabled = reducedMotion.matches;
-    toggle.title = reducedMotion.matches
-      ? "Motion is off to respect your device's reduced-motion setting."
-      : "Pause or resume animation on this page.";
+    if (toggle) {
+      toggle.textContent = reducedMotion.matches
+        ? "Reduced motion"
+        : paused ? "Resume motion" : "Pause motion";
+      toggle.disabled = reducedMotion.matches;
+      toggle.title = reducedMotion.matches
+        ? "Motion is off to respect your device's reduced-motion setting."
+        : "Pause or resume animation on this page.";
+    }
     if (paused || reducedMotion.matches) {
       finishReveals();
       resetDesk();
@@ -55,8 +58,7 @@
     if (reducedMotion.matches || !("IntersectionObserver" in window)) return;
 
     const items = document.querySelectorAll([
-      ".hero-heading > .eyebrow", ".hero h1", ".hero-bottom", ".notebook",
-      ".hero-footnote", ".section-heading", ".work > h2", ".section-lead",
+      ".section-heading", ".work > h2", ".section-lead",
       ".case", ".method-layout > div", ".method-list li", ".experience > h2",
       ".experience-row", ".toolkit", ".ai-note", ".about-copy",
       ".learning > div", ".contact-section h2", ".contact-bottom",
@@ -67,7 +69,7 @@
       entries.forEach((entry) => {
         if (entry.isIntersecting) reveal(entry.target);
       });
-    }, { threshold: 0.08 });
+    }, { threshold: 0, rootMargin: "0px 0px -4% 0px" });
 
     items.forEach((item) => {
       item.classList.add("reveal-item", "reveal-pending");
@@ -81,18 +83,22 @@
     });
   }
 
-  toggle.addEventListener("click", () => {
-    paused = !paused;
-    updateMotion();
-  });
+  if (toggle) {
+    toggle.addEventListener("click", () => {
+      paused = !paused;
+      updateMotion();
+    });
+  }
   reducedMotion.addEventListener("change", updateMotion);
   finePointer.addEventListener("change", resetDesk);
-  desk.addEventListener("pointermove", moveDesk);
-  desk.addEventListener("pointerleave", resetDesk);
-  desk.addEventListener("pointercancel", resetDesk);
+  if (desk) {
+    desk.addEventListener("pointermove", moveDesk);
+    desk.addEventListener("pointerleave", resetDesk);
+    desk.addEventListener("pointercancel", resetDesk);
+  }
   window.addEventListener("blur", resetDesk);
 
   updateMotion();
-  toggle.hidden = false;
+  if (toggle) toggle.hidden = false;
   observeReveals();
 })();
