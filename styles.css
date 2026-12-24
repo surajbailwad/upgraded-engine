@@ -250,11 +250,11 @@ mark {
 }
 
 .hl-under {
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 8' preserveAspectRatio='none'%3E%3Cpath d='M1 5.5Q15 1.5 30 5T59 4.5' fill='none' stroke='%23ac492b' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E");
-  background-repeat: repeat-x;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 8' preserveAspectRatio='none'%3E%3Cpath d='M1 4.2Q58 2.4 112 4.6T219 3.6' fill='none' stroke='%235f6f58' stroke-opacity='.58' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
   background-position: 0 100%;
-  background-size: 38px 6px;
-  padding-bottom: 4px;
+  background-size: 100% 5px;
+  padding-bottom: 3px;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
 }
