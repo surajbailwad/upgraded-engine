@@ -77,8 +77,9 @@ h3 {
 h1,
 h2 {
   font-family: var(--serif);
-  letter-spacing: -.055em;
-  line-height: 1.04;
+  letter-spacing: -.03em;
+  line-height: 1.12;
+  color: #18241d;
 }
 
 em {
@@ -179,31 +180,108 @@ nav a:hover {
 }
 
 .hero .eyebrow {
-  font-size: 12px;
+  font-size: 12.5px;
+  font-weight: 600;
 }
 
 .hero h1 {
-  font-size: clamp(60px, 6.5vw, 90px);
-  margin: 30px 0;
+  font-size: clamp(54px, 6vw, 84px);
+  margin: 28px 0 32px;
+  color: #18241d;
 }
 
 .hero h1 em {
   position: relative;
   display: inline-block;
-  color: var(--green);
+  color: #214c37;
+  padding-inline: .08em;
+  margin-left: -.08em;
+  z-index: 0;
+}
+
+.hero h1 em::before {
+  content: "";
+  position: absolute;
+  inset: .12em -.1em .06em -.08em;
+  background: linear-gradient(104deg, transparent .6%, #dbe7b8 2.4%, #d3e1a9 54%, #e0eac3 95%, transparent 99%);
+  border-radius: .14em .28em .12em .22em;
+  transform: rotate(-1.2deg);
+  transform-origin: left center;
+  z-index: -1;
+  pointer-events: none;
 }
 
 .hero h1 em::after {
   content: "";
   position: absolute;
-  left: 0;
-  bottom: -12px;
-  width: 100%;
+  left: -.02em;
+  bottom: -10px;
+  width: calc(100% + .04em);
   height: 12px;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 14' preserveAspectRatio='none'%3E%3Cpath d='M2 9Q80 1 152 7T298 6' fill='none' stroke='%232f654b' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
-  opacity: .5;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 14' preserveAspectRatio='none'%3E%3Cpath d='M2 9Q80 1 152 7T298 6' fill='none' stroke='%232f654b' stroke-width='2.8' stroke-linecap='round'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  opacity: .72;
   transform-origin: left;
   pointer-events: none;
+}
+
+mark {
+  background: none;
+  color: inherit;
+}
+
+.hl-swipe,
+.hl-swipe-warm {
+  padding: .04em .22em .08em;
+  margin-inline: -.08em;
+  border-radius: .2em .38em .16em .32em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  color: #18241d;
+  font-weight: 600;
+}
+
+.hl-swipe {
+  background: linear-gradient(102deg, transparent 1%, #dce6bc 4%, #d5e2ad 65%, #e2ebc7 96%, transparent 99%);
+}
+
+.hl-swipe-warm {
+  background: linear-gradient(100deg, transparent 1%, #f1d9cb 4%, #edd0bf 65%, #f5e2d7 96%, transparent 99%);
+  color: #5a2a19;
+}
+
+.hl-under {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 8' preserveAspectRatio='none'%3E%3Cpath d='M1 5.5Q15 1.5 30 5T59 4.5' fill='none' stroke='%23ac492b' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-position: 0 100%;
+  background-size: 38px 6px;
+  padding-bottom: 4px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.hl-circle,
+.hl-circle-warm {
+  position: relative;
+  display: inline-block;
+  padding-inline: .24em;
+  margin-inline: -.08em;
+  z-index: 0;
+}
+
+.hl-circle::before,
+.hl-circle-warm::before {
+  content: "";
+  position: absolute;
+  inset: -.12em -.16em -.14em -.14em;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 52' preserveAspectRatio='none'%3E%3Cpath d='M16 14C44 4 128 3 148 16C162 25 151 43 114 46C68 50 18 46 8 31C2 22 14 10 38 7' fill='none' stroke='%23ac492b' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  opacity: .72;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.hl-circle-warm::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 52' preserveAspectRatio='none'%3E%3Cpath d='M14 15C46 3 130 4 150 18C161 27 148 44 108 46C62 49 16 44 8 30C2 21 18 9 42 7' fill='none' stroke='%232f654b' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+  opacity: .68;
 }
 
 .hero-bottom {
@@ -1311,10 +1389,25 @@ summary:hover {
 
 .contact-section h2 {
   font-size: clamp(44px, 6.3vw, 86px);
+  color: #f3f0e8;
 }
 
 .contact-section h2 em {
+  position: relative;
+  display: inline-block;
   color: #c9dcaf;
+}
+
+.contact-section h2 em::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 100%;
+  height: 10px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 14' preserveAspectRatio='none'%3E%3Cpath d='M2 9Q80 1 152 7T298 6' fill='none' stroke='%23c9dcaf' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  opacity: .6;
+  pointer-events: none;
 }
 
 .contact-desk {
@@ -1449,7 +1542,11 @@ html[data-motion] .reveal-item:focus-within {
   --reveal-delay: .16s;
 }
 
-html[data-motion] .hero h1.reveal-entered em::after {
+html[data-motion="running"] .hero h1 em::before {
+  animation: marker-sweep .7s cubic-bezier(.2, .7, .2, 1) .15s both;
+}
+
+html[data-motion="running"] .hero h1 em::after {
   animation: ink-stroke .85s ease .35s both;
 }
 
@@ -1554,6 +1651,16 @@ html[data-motion="paused"] *::before,
 html[data-motion="paused"] *::after {
   animation-play-state: paused !important;
   transition: none !important;
+}
+
+@keyframes marker-sweep {
+  from {
+    transform: scaleX(0) rotate(-1.2deg);
+  }
+
+  to {
+    transform: scaleX(1) rotate(-1.2deg);
+  }
 }
 
 @keyframes ink-stroke {
@@ -1886,9 +1993,9 @@ html[data-motion="paused"] *::after {
   }
 
   .hero h1 {
-    font-size: clamp(44px, 12vw, 68px);
-    margin-block: 25px;
-    letter-spacing: -.065em;
+    font-size: clamp(42px, 11vw, 62px);
+    margin-block: 24px 28px;
+    letter-spacing: -.035em;
   }
 
   .hero h1 br {
@@ -2162,6 +2269,7 @@ html[data-motion="paused"] *::after {
   }
 
   .contact-section,
+  .contact-section h2,
   .scale-visual {
     background: white;
     color: var(--ink);

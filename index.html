@@ -36,7 +36,7 @@
     <nav aria-label="Main navigation">
       <a href="#work">The work</a>
       <a href="#about">The person</a>
-      <a href="#contact">Say hello <span aria-hidden="true">↗</span></a>
+      <a href="#contact">Say hello <svg class="glyph" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M4 12 12 4M6 4h6v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
     </nav>
   </header>
 
@@ -48,9 +48,9 @@
         <div class="hero-bottom">
           <div>
             <p class="intro">New customers. A growing product. A platform ready for change.
-              I'm drawn to the engineering that makes <em>what comes next</em> possible.</p>
+              I'm drawn to the engineering that makes <em class="hl-circle">what comes next</em> possible.</p>
             <div class="hero-actions">
-              <a class="text-link" href="#work">A few chapters in that story <span aria-hidden="true">↘</span></a>
+              <a class="text-link" href="#work">A few chapters in that story <span aria-hidden="true"><svg class="glyph" viewBox="0 0 16 16" fill="none" focusable="false"><path d="M4 4l8 8M6 12h6V6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
               <a class="resume-link" href="resume.pdf" download>Download r&eacute;sum&eacute;</a>
             </div>
           </div>
@@ -73,10 +73,10 @@
         </div>
         <p class="hand-note">That's 75× faster.</p>
         <div class="notebook-bottom"><span>Performance with a purpose.</span><a href="#latency"
-            aria-label="Read the API performance case study">↗</a></div>
+            aria-label="Read the API performance case study"><svg class="glyph" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M4 12 12 4M6 4h6v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
       </aside>
       <div class="hero-footnote"><span>Building backend systems since 2022</span><span>Java / Spring Boot / Event-driven
-          architecture</span><a href="#experience">Currently at OpenText <span aria-hidden="true">↗</span></a></div>
+          architecture</span><a href="#experience">Currently at OpenText <svg class="glyph" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M4 12 12 4M6 4h6v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
     </section>
 
     <section class="work wrap section" id="work" aria-labelledby="work-title">
@@ -90,8 +90,8 @@
         <div class="case-copy">
           <p class="case-meta">01.1 / SCIENTIFIC GAMES / SUBSCRIPTIONS</p>
           <h3>A product idea.<br>Half a million users.</h3>
-          <p>I delivered New Zealand Lottery's core subscription feature <strong>end to end, on schedule</strong>,
-            enabling onboarding of 500K+ monthly users.</p>
+          <p>I delivered New Zealand Lottery's core subscription feature <strong class="hl-under">end to end, on schedule</strong>,
+            enabling onboarding of <mark class="hl-swipe">500K+ monthly users</mark>.</p>
           <p>The architecture was designed jointly with my team lead and fellow engineers.</p>
           <ul class="inline-tags" aria-label="Technologies">
             <li>Spring Boot</li>
@@ -120,7 +120,7 @@
           <p class="case-meta">01.2 / SCIENTIFIC GAMES / PAYMENTS</p>
           <h3>A new way to pay.<br>Built around the draw.</h3>
           <p>I introduced a pay-as-you-go credit card option for the lottery subscription platform. The payment flow
-            followed the draw schedule, with the launch recognized by a Spot Award in 2025.</p>
+            followed the draw schedule, with the launch recognized by a <mark class="hl-swipe-warm">Spot Award</mark> in 2025.</p>
           <ul class="inline-tags" aria-label="Project focus">
             <li>Card payments</li>
             <li>Subscriptions</li>
@@ -160,9 +160,9 @@
         <div class="case-copy">
           <p class="case-meta">01.3 / OPENTEXT / PERFORMANCE</p>
           <h3>A new customer.<br>A system ready for them.</h3>
-          <p>A healthcare customer was coming on board on a tight deadline. I profiled the system, traced the slow API
+          <p>A healthcare customer was coming on board on a tight deadline. I <span class="hl-under">profiled the system</span>, traced the slow API
             responses, and brought a proposed solution to the architect. The resulting changes brought critical
-            monitoring APIs below a second.</p>
+            monitoring APIs <mark class="hl-swipe">below a second</mark>.</p>
           <ul class="inline-tags" aria-label="Technologies">
             <li>Java</li>
             <li>Concurrency</li>
@@ -181,7 +181,7 @@
           </details>
         </div>
         <figure class="latency-figure">
-          <figcaption>RESPONSE TIME / SECONDS <span>Lower is better ↓</span></figcaption>
+          <figcaption>RESPONSE TIME / SECONDS <span>Lower is better <svg class="glyph" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M8 3v10M4 9l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></figcaption>
           <div class="chart-row"><span>Before</span><strong>45.0</strong>
             <div class="chart-track">
               <div class="bar before"></div>
@@ -203,7 +203,7 @@
           <p class="case-meta">01.4 / OPENTEXT / MIGRATION</p>
           <h3>The next platform needs<br>a path from the last one.</h3>
           <p>A modern platform is only part of the story; customers need a practical way to get there. I completed the
-            migration service that helped a healthcare customer move from legacy monitoring to its modern successor.</p>
+            <span class="hl-under">migration service</span> that helped a healthcare customer move from legacy monitoring to its modern successor.</p>
           <ul class="inline-tags" aria-label="Project focus">
             <li>Migration service</li>
             <li>30K configuration items</li>
@@ -220,7 +220,7 @@
         <figure class="migration-visual" aria-label="Migration time fell from over 24 hours to under 1 hour">
           <span class="visual-label">TIME GIVEN BACK</span>
           <div class="migration-before">24+ <span>hours</span></div>
-          <span class="migration-arrow" aria-hidden="true">↘</span>
+          <span class="migration-arrow" aria-hidden="true"><svg class="glyph" viewBox="0 0 24 24" fill="none" focusable="false"><path d="M5 5l14 14M10 19h9v-9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
           <div class="migration-after">&lt;1 <em>hour.</em></div>
           <p>30,000 items. QA validated.</p>
         </figure>
@@ -276,7 +276,7 @@
         </div>
         <div class="experience-description">
           <p>Helping a monitoring platform evolve while supporting the customers using it: faster APIs, a route off
-            legacy systems, and a shift toward event-driven processing.</p>
+            legacy systems, and a shift toward <span class="hl-under">event-driven processing</span>.</p>
           <p>The work spans proposing changes, building services, reviewing code, deploying, and investigating
             production issues.</p>
           <details>
@@ -298,14 +298,14 @@
         <div class="experience-date">SEP 2022 — JUN 2025</div>
         <div class="experience-company">
           <h3>Scientific Games</h3>
-          <p>Associate → Software Engineer</p><span>Lottery subscription platforms</span>
+          <p>Associate <svg class="glyph" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg> Software Engineer</p><span>Lottery subscription platforms</span>
         </div>
         <div class="experience-description">
-          <p>I built subscriptions and payments and resolved defects across a <strong>90+ microservice platform</strong>
+          <p>I built subscriptions and payments and resolved defects across a <strong class="hl-circle-warm">90+ microservice platform</strong>
             spanning Spring Boot, Node.js, and Mule.</p>
           <p>Beyond feature delivery, I helped fellow engineers with high- and low-level design and code quality, and
             was trusted to make production database schema changes.</p>
-          <p class="award"><span aria-hidden="true">✳</span> Spot Award, 2025 — pay-as-you-go card payment launch.</p>
+          <p class="award"><span aria-hidden="true"><svg class="glyph" viewBox="0 0 24 24" fill="none" focusable="false"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span> Spot Award, 2025 — pay-as-you-go card payment launch.</p>
           <details>
             <summary>More from this chapter <span aria-hidden="true">+</span></summary>
             <div class="detail-content">
@@ -392,13 +392,13 @@
           </div>
         </dl>
       </div>
-      <aside class="ai-note"><span class="ai-symbol" aria-hidden="true">✳</span>
+      <aside class="ai-note"><span class="ai-symbol" aria-hidden="true"><svg class="glyph" viewBox="0 0 24 24" fill="none" focusable="false"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
         <div>
           <h3>From building with AI to building it in.</h3>
           <p>I use GitHub Copilot with multiple LLMs for debugging, test generation, and refactoring. I'm also exploring
             LLM integrations, retrieval-augmented generation (RAG), and AI agents as capabilities within a product.</p>
           <p>I'm especially interested in the design questions: where these tools fit, how they behave at scale, and how
-            to make them dependable.</p>
+            to make them <mark class="hl-swipe">dependable</mark>.</p>
         </div>
       </aside>
     </section>
@@ -434,8 +434,8 @@
           <p class="eyebrow">04 / Away from the keyboard</p>
           <h2 id="about-title">Not always<br><em>at a terminal.</em></h2>
           <p>I'm drawn to challenging problems, designing new systems, and making existing ones more efficient and
-            reliable. High-level design and new tools keep me curious. But not everything I enjoy has a deployment
-            pipeline.</p>
+            reliable. High-level design and new tools keep me curious. But <span class="hl-under">not everything I enjoy has a deployment
+            pipeline</span>.</p>
           <p>Outside work, football, motorcycle rides, and six days a week at the gym keep me moving. I'm a foodie, too.
             Good food is very much part of the plan.</p>
           <p class="personal-note">Curious about systems.<br>Happiest building something that works.</p>
@@ -511,7 +511,7 @@
     <section class="contact-section" id="contact" aria-labelledby="contact-title">
       <div class="wrap">
         <div class="section-heading">
-          <p class="eyebrow">The next page</p><a class="back-top" href="#top">Back to top ↑</a>
+          <p class="eyebrow">The next page</p><a class="back-top" href="#top">Back to top <svg class="glyph" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M8 13V3M4 7l4-4 4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
         <div class="contact-intro">
           <h2 id="contact-title">Good things start<br>with <em>a conversation.</em></h2>
@@ -550,11 +550,9 @@
         </div>
         <div class="contact-bottom">
           <p>About what you're building next,<br>or the best road for a weekend ride.</p>
-          <div class="contact-links"><a href="mailto:surajbailwad@gmail.com">surajbailwad@gmail.com <span
-                aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/surajbailwad/" target="_blank"
-              rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a><a
-              href="https://github.com/surajbailwad" target="_blank" rel="noopener noreferrer">GitHub <span
-                aria-hidden="true">↗</span></a></div>
+          <div class="contact-links"><a href="mailto:surajbailwad@gmail.com">surajbailwad@gmail.com <svg class="glyph" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M4 12 12 4M6 4h6v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a href="https://www.linkedin.com/in/surajbailwad/" target="_blank"
+              rel="noopener noreferrer">Connect on LinkedIn <svg class="glyph" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M4 12 12 4M6 4h6v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a
+              href="https://github.com/surajbailwad" target="_blank" rel="noopener noreferrer">GitHub <svg class="glyph" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M4 12 12 4M6 4h6v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
         </div>
       </div>
     </section>
